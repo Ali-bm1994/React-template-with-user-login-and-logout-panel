@@ -1,0 +1,7 @@
+.buy-btn{
+    color: aliceblue;
+    text-decoration: none;
+}
+.buy-btn:hover{
+    color: black;
+}

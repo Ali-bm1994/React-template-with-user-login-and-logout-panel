@@ -1,0 +1,13 @@
+.articleWrapper{
+    text-align: center;
+}
+.linkBtn{
+    text-decoration: none;
+    border: 1px solid green;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 0 10px;
+}
+.containerBtn{
+    padding: 0 20px;
+}
